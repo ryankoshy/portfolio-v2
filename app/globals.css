@@ -1,8 +1,10 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #F1EFE7;
+  --foreground: #1F1F1F;
+  --loader-bg: #E0E0D8;
+  --stroke: rgba(0, 0, 0, 0.2);
 }
 
 @theme inline {
@@ -14,8 +16,10 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #F1EFE7;
+    --foreground: #1F1F1F;
+    --loader-bg: #E0E0D8;
+    --stroke: rgba(0, 0, 0, 0.2);
   }
 }
 
