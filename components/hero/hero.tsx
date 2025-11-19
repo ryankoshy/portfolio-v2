@@ -213,7 +213,7 @@ export const Hero = () => {
                 {new Array(15).fill(0).map((_, index) => {
                     return (
                         <div className="image" key={index}>
-                            <img src="/card-backing.png" alt="playing card backface" className="hero-images rounded-4xl" />
+                            <img src="/card-backing.png" alt="playing card backface" className="hero-images rounded-xl lg:rounded-4xl" />
                         </div>
                     )
                 })}
@@ -248,22 +248,22 @@ export const Hero = () => {
             </div>
 
             <div className="header">
-                <h1 className="hero-h1">Visual engineering for modern brands</h1>
+                <h1 className="hero-h1">Delivering delight and diligence, since 2001.</h1>
             </div>
 
             <div className="site-info">
-                <h2 className="hero-h2">I'm a design engineer who builds interfaces, animates interactions, and creates experiences with delight.</h2>
+                <h2 className="hero-h2">Software Engineer</h2>
 
                 <div className="divider"></div>
 
                 <div className="site-info-copy">
-                    <p className="hero-paragraph">Software Development Engineer</p>
-                    <p className="hero-paragraph">Seattle, Washington</p>
+                    <p className="hero-paragraph">Currently building @ Solute</p>
+                    <p className="hero-paragraph opacity-60">Seattle, Washington</p>
                 </div>
             </div>
 
             <div className="hero-footer">
-                <h2 className="hero-h2">Check out my work</h2>
+                <h2 className="hero-h2">Scroll for more</h2>
             </div>
         </section>
     )
