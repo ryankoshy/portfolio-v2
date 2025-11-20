@@ -1,0 +1,222 @@
+.experience-h1 {
+    font-size: 3.5rem;
+    font-weight: 500;
+    letter-spacing: -0.1rem;
+    line-height: 1.2;
+}
+
+.experience-h2 {
+    font-size: 1.75rem;
+    font-weight: 500;
+    letter-spacing: -0.02rem;
+    line-height: 1.3;
+}
+
+.experience-p {
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.experience-body {
+    font-size: 1.25rem;
+    font-weight: 450;
+    line-height: 1.6;
+    letter-spacing: -0.01rem;
+}
+
+.slider-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.experience-intro, .slider, .experience-outro {
+    position: relative;
+    width: 100%;
+    height: 100svh;
+    overflow: hidden;
+}
+
+.experience-intro, .experience-outro {
+    padding: 2rem;
+    align-content: center;
+    background-color: var(--foreground);
+    color: var(--background);
+}
+
+.experience-intro .experience-h1,
+.experience-outro .experience-h1 {
+    width: 50%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.slider-images {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.slider-images::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.35);
+}
+
+.slider-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    transform-origin: center;
+    will-change: transform, opacity;
+}
+
+.slider-content {
+    position: absolute;
+    top: 50%;
+    left: 2rem;
+    transform: translateY(-50%);
+    width: 50%;
+    color: #FFF;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.slider-title {
+    overflow: hidden;
+}
+
+.slider-subtitle {
+    overflow: hidden;
+    opacity: 0.85;
+}
+
+.slider-timeline {
+    overflow: hidden;
+    opacity: 0.7;
+}
+
+.slider-description {
+    overflow: hidden;
+    max-width: 90%;
+    opacity: 0.9;
+}
+
+.slider-indicator {
+    position: absolute;
+    top: 50%;
+    right: 2rem;
+    transform: translateY(-50%);
+}
+
+.slider-indices {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+}
+
+.slider-indices p {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: #FFF;
+}
+
+.index {
+    position: relative;
+    width: 1.25rem;
+    display: flex;
+    justify-content: flex-end;
+    will-change: opacity;
+}
+
+.marker {
+    position: relative;
+    width: 0.75rem;
+    height: 1px;
+    background-color: #FFF;
+    transform-origin: right;
+    will-change: transform;
+    transform: scaleX(0);
+}
+
+.slider-progress-bar {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 1px;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
+.slider-progress {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%) scaleY(0);
+    width: 3px;
+    height: 100%;
+    background-color: #FFF;
+    transform-origin: top;
+    will-change: transform;
+}
+
+.experience-line {
+    position: relative;
+    display: block;
+    will-change: transform;
+}
+
+.line {
+    overflow: hidden;
+    display: block;
+}
+
+@media (max-width: 1000px) {
+    .experience-h1 {
+        font-size: 2.25rem;
+        letter-spacing: 0;
+    }
+
+    .experience-h2 {
+        font-size: 1.5rem;
+    }
+
+    .experience-p {
+        font-size: 0.95rem;
+    }
+
+    .experience-body {
+        font-size: 1.125rem;
+    }
+
+    .experience-intro .experience-h1,
+    .experience-outro .experience-h1 {
+        width: 100%;
+    }
+
+    .slider-content {
+        top: 5rem;
+        left: 0;
+        transform: none;
+        width: 100%;
+        padding: 2rem;
+        gap: 1rem;
+    }
+
+    .slider-description {
+        max-width: 100%;
+    }
+
+    .slider-indicator {
+        top: unset;
+        transform: none;
+        bottom: 2rem;
+    }
+}

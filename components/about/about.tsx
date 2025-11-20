@@ -5,6 +5,7 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { Flip } from "gsap/Flip";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { marqueeImages } from "@/constants/images";
 
 gsap.registerPlugin(Flip);
 gsap.registerPlugin(ScrollTrigger);
@@ -208,17 +209,17 @@ export const About = () => {
         <div className="about-container">
             <section className="about-hero">
                 <h1 className="about-h1">
-                    I'm a design engineer based in Seattle, Washington. I craft experiences, build interfaces, and animate interactions. I believe form and function are intertwined.
+                    While I'm not on the clock, I enjoy building to keep learning and maintain my curiosity. Below is some of my recent work.
                 </h1>
             </section>
 
             <section className="marquee">
                 <div className="marquee-wrapper">
                     <div className="marquee-images">
-                        {new Array(12).fill(0).map((_, index) => {
+                        {marqueeImages.map((_, index) => {
                             return (
                                 <div className={`marquee-img${index === 6 ? ' pin' : ''}`} key={index}>
-                                    <img src="/card-backing.png" alt="playing card backface" className="marquee-image-elements rounded-xl lg:rounded-4xl" />
+                                    <img src={marqueeImages[index].image} alt={marqueeImages[index].alt} className="marquee-image-elements" />
                                 </div>
                             )
                         })}
@@ -232,21 +233,21 @@ export const About = () => {
                     <div className="horizontal-slide">
                         <div className="col">
                             <h3 className="about-h3">
-                                I studied Electrical Engineering at Cal Poly, San Luis Obispo - but I've been building things for well over a decade. Since graduating, I've taught myself to develop full-stack applications.
+                               Briefly is a mobile app built with React Native, Expo, and ElevenLabs. It's a conversational voice agent that brings you news, so you don't have to go hunting through feeds.
                             </h3>
                         </div>
                         <div className="col">
-                            <img src="/card-backing.png" alt="playing card backface" className="slide-images rounded-xl lg:rounded-4xl" />
+                            <img src="/briefly.png" alt="playing card backface" className="slide-images rounded-xl lg:rounded-4xl" />
                         </div>
                     </div>
                     <div className="horizontal-slide">
                         <div className="col">
                             <h3 className="about-h3">
-                                While I'm not at my desk, I enjoy working on my car, playing basketball, and lifting weights. I firmly believe that the best ideas come from latent thought.
+                                Promptr is a chrome extension built on vanilla HTML/CSS/JS and serverless functions. It enables one-click prompt engineering and bookmarking for power users of LLMs.
                             </h3>
                         </div>
                         <div className="col">
-                            <img src="/card-backing.png" alt="playing card backface" className="slide-images rounded-xl lg:rounded-4xl" />
+                            <img src="/promptr.png" alt="playing card backface" className="slide-images rounded-xl lg:rounded-4xl" />
                         </div>
                     </div>
                 </div>
@@ -254,8 +255,34 @@ export const About = () => {
 
             <section className="about-outro">
                 <h1 className="about-h1">
-                    Enough about me - keep scrolling to see the good stuff, like what I can do and what I've built.
+                    Now that you've learned about me, I'd love to hear from you. Get in touch using the links below.
                 </h1>
+                <div className="w-full items-center justify-center gap-2 flex absolute bottom-4">
+                    <a 
+                        href="https://www.linkedin.com/in/ryankoshy" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        className="footer-link"
+                    >
+                        LinkedIn
+                    </a>
+                    <p className="footer-p">{` `}/{' '}</p>
+                    <a 
+                        href="https://github.com/ryankoshy" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        className="footer-link"
+                    >
+                        GitHub
+                    </a>
+                    <p className="footer-p">{' '}/{' '}</p>
+                    <a 
+                        href="mailto:koshyryan@gmail.com"
+                        className="footer-link"
+                    >
+                        Email
+                    </a>
+                </div>
             </section>
         </div>
     )
