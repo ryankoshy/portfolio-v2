@@ -159,6 +159,17 @@
         width: 100%;
     }
 
+    .about-outro {
+        height: auto;
+        min-height: 0;
+        padding: 4rem 2rem 5rem 2rem;
+    }
+    
+    .about-outro > div {
+        position: static;
+        margin-top: 2rem;
+    }
+
     .marquee-wrapper {
         width: 300%;
     }
